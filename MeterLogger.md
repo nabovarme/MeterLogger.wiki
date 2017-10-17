@@ -1,5 +1,5 @@
 ### Set up build environment
-[[images/programmer_front_small.jpg]] [[images/programmer_back_small.jpg]]
+[[images/programmer_front.jpg]] [[images/programmer_back.jpg]]
 
 Given the serial programmer is connected to /dev/ttyUSB0, run:
 ```  
@@ -24,7 +24,7 @@ insert into `meters` (`serial`, `key`) values ('9999999', 'ef500c9268cf749016d26
 ### Build and flash
 Put jumper on pins marked 'PRG' and connect the serial programmer to the MeterLogger
 
-[[images/meterlogger_small.jpg]] [[images/meterlogger_with_programmer_small.jpg]]
+[[images/meterlogger.jpg]] [[images/meterlogger_with_programmer.jpg]]
 
 Run the following to clean, build and flash:
 ```  
