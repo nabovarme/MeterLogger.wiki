@@ -16,7 +16,7 @@ perl -e 'print map(chr(int rand(256)), 1..16)'|xxd -g 16
 and copy the generated key (ef500c9268cf749016d26d6cbfaaf7bf)
 
 ### Set meter up in database
-in mysql run:
+in mysql client run:
 ```  
 insert into `meters` (`serial`, `key`) values ('9999999', 'ef500c9268cf749016d26d6cbfaaf7bf');
 ```  
