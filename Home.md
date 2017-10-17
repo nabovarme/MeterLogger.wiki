@@ -1,5 +1,3 @@
-Welcome to the kamstrup-wifi wiki!
-
 ### Set up build environment
 Given the serial programmer is connected to /dev/ttyUSB0, run:
 ```  
