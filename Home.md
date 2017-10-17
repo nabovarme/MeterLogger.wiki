@@ -1,7 +1,6 @@
 Welcome to the kamstrup-wifi wiki!
 
-Set up build environment
-
+### **Set up build environment**
 git clone https://github.com/nabovarme/MeterLogger.git
 cd MeterLogger
 sudo docker build -t meterlogger:latest .
