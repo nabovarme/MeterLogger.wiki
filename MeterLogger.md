@@ -34,8 +34,10 @@ Put jumper on pins marked 'PRG' and connect the serial programmer to the MeterLo
 
 Run the following to clean, build and flash:
 ```  
-KEY=ef500c9268cf749016d26d6cbfaaf7bf AP=1 make clean all flashall
+KEY=[key] AP=1 make clean all flashall
 ```  
+
+where [key] is the key copied in previous step.
 
 links:
 http://41j.com/blog/2015/01/esp8266-notes-summary/
