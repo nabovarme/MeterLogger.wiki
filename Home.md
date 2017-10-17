@@ -7,6 +7,8 @@ It can be ordered from https://www.banggood.com/FT232RL-FTDI-USB-To-TTL-Serial-C
 
 MeterLogger is running at 3.3 V, so remember to configure the adapter for 3.3 V!
 
+Schematic and PCB images can be found [here](Electronic) 
+
 Given the serial programmer is connected to /dev/ttyUSB0, run:
 ```  
 git clone https://github.com/nabovarme/MeterLogger.git
