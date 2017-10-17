@@ -12,3 +12,5 @@ The 230 VAC power supply Kamstrup supply does not give enough current for wirele
 [[images/3-5W-Power-Adapter-AC-110V-220V-85-265V-to-DC-3-3V-1A-Switch-Power.jpg]]
 
 https://www.aliexpress.com/item/3-5W-Power-Adapter-AC-110V-220V-85-265V-to-DC-3-3V-1A-Switch-Power/1861156180.html?spm=a2g0s.9042311.0.0.DFaxcV
+
+The Eagle PCB can be found [here](https://github.com/nabovarme/MeterLogger/tree/mesh/pcb/psu)
