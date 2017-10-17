@@ -1,7 +1,7 @@
 Welcome to the kamstrup-wifi wiki!
 
 ### Set up build environment
-`` git clone https://github.com/nabovarme/MeterLogger.git
+``` git clone https://github.com/nabovarme/MeterLogger.git
 cd MeterLogger
 sudo docker build -t meterlogger:latest .
 docker run -t -i --device=/dev/ttyUSB0 meterlogger:latest
