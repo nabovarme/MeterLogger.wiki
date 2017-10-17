@@ -41,6 +41,11 @@ KEY=<key> AP=1 make clean all flashall
 
 where &lt;key&gt; is the key copied in previous step.
 
-### Power on the meter with the MeterLogger installed and wait for the wireless network named KAM_&lt;serial&gt; to appear. Connect to the network with the 16 first characters from the key as password.
+### Configure MeterLogger
+Power on the meter with the MeterLogger installed and wait for the wireless network named KAM_&lt;serial&gt; to appear. Connect to the network with the 16 first characters from the key as password.
 
 The configuration webpage should now appear and MeterLogger can now be configured in a time window of 2 minutes.
+
+For MeterLogger's in Kamstrup meters only the wireless network and password is needed to configure.
+
+For impulse based loggers also the serial number, pulses/kWh and start reading is needed.
