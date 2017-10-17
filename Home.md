@@ -1,6 +1,10 @@
 [[images/meterlogger_small.jpg]]
 
 ### Set up build environment
+[[images/programmer_front_small.jpg]]
+
+[[images/programmer_back_small.jpg]]
+
 Given the serial programmer is connected to /dev/ttyUSB0, run:
 ```  
 git clone https://github.com/nabovarme/MeterLogger.git
@@ -23,6 +27,7 @@ insert into `meters` (`serial`, `key`) values ('9999999', 'ef500c9268cf749016d26
 
 ### Build and flash
 [[images/meterlogger_with_programmer_small.jpg]]
+
 Put jumper on pins marked 'PRG' and connect the serial programmer to the MeterLogger
 ```  
 KEY=ef500c9268cf749016d26d6cbfaaf7bf AP=1 make clean all flashall
