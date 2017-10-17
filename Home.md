@@ -3,7 +3,7 @@ MeterLogger for Kamstrup meters are programmed with a standard FT232RL FTDI USB 
 
 [[images/programmer_front.jpg]] [[images/programmer_back.jpg]]
 
-It can be ordered from https://www.banggood.com/FT232RL-FTDI-USB-To-TTL-Serial-Converter-Adapter-Module-For-Arduino-p-917226.html
+It can be ordered from [Banggood](https://www.banggood.com/FT232RL-FTDI-USB-To-TTL-Serial-Converter-Adapter-Module-For-Arduino-p-917226.html) or [AliExpress](https://www.aliexpress.com/item/Free-Shipping-FT232RL-FT232-USB-TO-TTL-5V-3-3V-Download-Cable-To-Serial-Adapter-Module/2019244368.html)
 
 MeterLogger is running at 3.3 V, so remember to configure the adapter for 3.3 V!
 
@@ -40,7 +40,3 @@ KEY=<key> AP=1 make clean all flashall
 ```  
 
 where &lt;key&gt; is the key copied in previous step.
-
-links:
-http://41j.com/blog/2015/01/esp8266-notes-summary/
-gode posts om esp8266
