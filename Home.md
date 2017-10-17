@@ -6,15 +6,13 @@ cd MeterLogger
 sudo docker build -t meterlogger:latest .
 docker run -t -i --device=/dev/ttyUSB0 meterlogger:latest
 
-Generate master key
-
+### Generate master key
 perl -e 'print map(chr(int rand(256)), 1..16)'|xxd -g 16
 
 
-Set meter up in database
+### Set meter up in database
 
-Build and flash
-
+### Build and flash
 KEY=ef500c9268cf749016d26d6cbfaaf7bf AP=1 make clean all flashall
 
 links:
