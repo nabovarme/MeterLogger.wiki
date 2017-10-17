@@ -22,6 +22,7 @@ insert into `meters` (`serial`, `key`) values ('9999999', 'ef500c9268cf749016d26
 ```  
 
 ### Build and flash
+[[images/meterlogger_with_programmer_small.jpg]]
 Put jumper on pins marked 'PRG' and connect the serial programmer to the MeterLogger
 ```  
 KEY=ef500c9268cf749016d26d6cbfaaf7bf AP=1 make clean all flashall
