@@ -1,4 +1,4 @@
-![MeterLogger](meterlogger.jpg)
+[[images/meterlogger.jpg]]
 
 ### Set up build environment
 Given the serial programmer is connected to /dev/ttyUSB0, run:
