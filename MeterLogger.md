@@ -1,5 +1,10 @@
 ### Set up build environment
+MeterLogger for Kamstrup meters are programmed with a standard FT232RL FTDI USB to TTL serial adapter also used for Arduino
 [[images/programmer_front.jpg]] [[images/programmer_back.jpg]]
+
+It can be ordered from https://www.banggood.com/FT232RL-FTDI-USB-To-TTL-Serial-Converter-Adapter-Module-For-Arduino-p-917226.html
+
+MeterLogger is running at 3.3 V, so remember to configure the adapter for 3.3 V!
 
 Given the serial programmer is connected to /dev/ttyUSB0, run:
 ```  
