@@ -3,6 +3,8 @@
 
 The watchdog IC U2 is not needed and should be removed from the PCB in the future. Same for snubber circuits C1 and R6 + C2 and R10.
 
+If "AC IN" is connected to the 230 VAC on the power supply module, the two "OUT 1"/"OUT 2" can be used as software controlled 230 VAC outputs.
+
 ### PCB
 [[images/kamstrup-wifi+power_print.png]] [[images/kamstrup-wifi+power_print_top.png]] [[images/kamstrup-wifi+power_print_bottom.png]]
 
