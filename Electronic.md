@@ -19,6 +19,8 @@ If "AC IN" is connected to the 230 VAC on the power supply module, the two "OUT 
 | ESP            |          | ESP8266 ESP-07                                                            |
 | PCB            |          | https://dirtypcbs.com/store/designer/details/8041/518/kamstrup-wifi-power |
 | PSU PCB        |          | https://dirtypcbs.com/store/designer/details/8041/3578/psu-zip            |
+
+
 ### PCB
 [[images/kamstrup-wifi+power_print.png]] [[images/kamstrup-wifi+power_print_top.png]] [[images/kamstrup-wifi+power_print_bottom.png]]
 
