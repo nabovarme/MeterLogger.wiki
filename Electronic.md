@@ -7,21 +7,15 @@ If "AC IN" is connected to the 230 VAC on the power supply module, the two "OUT 
 
 ### Partlist
 
-Part            RS#
-
-JP1, JP2, JP3   821-8701
-
-KAM             702-2937
-
-OK1, OK2        691-2319
-
-R1, R2, R3     721-7820
-
-R4, R5, R6, R7  721-7707
-
-R8, R9          721-6867
-
-T1, T2          792-0709
+| Part           | RS#      | Description        |
+| :------------- | :------- | :------------------|
+| JP1, JP2, JP3  | 821-8701 |                    |
+| KAM            | 702-2937 |                    |
+| OK1, OK2       | 691-2319 |                    |
+| R1, R2, R3     | 721-7820 |                    |
+| R4, R5, R6, R7 | 721-7707 |                    |
+| R8, R9         | 721-6867 |                    |
+| T1, T2         | 792-0709 |                    |
 
 
 ### PCB
