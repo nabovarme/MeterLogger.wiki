@@ -5,7 +5,7 @@ The watchdog IC U2 is not needed and should be removed from the PCB in the futur
 
 If "AC IN" is connected to the 230 VAC on the power supply module, the two "OUT 1"/"OUT 2" can be used as software controlled 230 VAC outputs.
 
-### Partlist regering to RS Component numbers
+### Partlist refering to RS Component numbers
 
 | Part           | RS#      | Description                                                               |
 | :------------- | :------- | :-------------------------------------------------------------------------|
