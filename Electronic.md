@@ -16,7 +16,7 @@ If "AC IN" is connected to the 230 VAC on the power supply module, the two "OUT 
 | R4, R5, R6, R7 | 721-7707 | 0805 330Ω Resistor                                                        |
 | R8, R9         | 721-6867 | 0805 120Ω Resistor                                                        |
 | T1, T2         | 792-0709 | BT137S-600D TRIAC, 600V 8A                                                |
-| ESP            |          | ESP8266 ESP-07                                                            |
+| ESP            |          | Ai-Thinker ESP8266 ESP-07                                                 |
 | PCB            |          | https://dirtypcbs.com/store/designer/details/8041/518/kamstrup-wifi-power |
 | PSU PCB        |          | https://dirtypcbs.com/store/designer/details/8041/3578/psu-zip            |
 
