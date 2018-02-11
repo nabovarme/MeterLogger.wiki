@@ -17,15 +17,19 @@ Data is transmitted byte wise in a binary data format. 8 data bit represent one 
 The destination address is included in order to prepare a future enhanced version of the protocol. For heat meters the destination address is 3Fh. The logger top module use 7Fh and the logger base module use BFh. Included in the data link layer is a CRC with reference to the CCITT-standard using the polynomial 1021h. Only deviation from the standard is the initial value, which is 0000h instead of FFFFh. The CRC result is calculated for destination address, CID and data. CRC is transmitted with MSByte first and LSByte last.
 I decided to include a table of all possible CRC checksums for the given length in my code so I did not have to compute it on each frame. In the *user/kmp.c file you can see the checksum table.
 
-###Application layer
+### Application layer
+
 Most data in the application layer is handled in a KMP register format. You use command id's (CID's) to tell the Kamstrup which registers you are interested in.
 The Kamstrup specifies a variable length register format. This format includes three bytes show below:
 
 ![](https://imgur.com/M2xIqN4)
 
 • The first byte defines which unit the value is in
+
 • the second byte defines the byte length of the value
+
 • the third byte tells about the sign and exponent of the value.
+
 Kamstrup implements floating numbers by the use of the following equation:
 
 ![](https://imgur.com/jvlNriV)
