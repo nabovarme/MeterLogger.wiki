@@ -8,6 +8,7 @@ here is some excerpts:
 The Kamstrup Multical 601 protocol is a serial protocol with 1200 bits per second. The protocol is a request-response protocol where the data is encoded in many frames where each is 8 bits.
 The data frame is based on the OSI model. In this protocol, only three layers of the OSI model are used. These are the physical layer, data link and the application layer. The figure below show how each of the layers (shown as shaded) is related to the data frame.
 
+
 [[images/3.png]]
 
 
@@ -24,7 +25,7 @@ I decided to include a table of all possible CRC checksums for the given length 
 Most data in the application layer is handled in a KMP register format. You use command id's (CID's) to tell the Kamstrup which registers you are interested in.
 The Kamstrup specifies a variable length register format. This format includes three bytes show below:
 
-![](https://imgur.com/M2xIqN4)
+[[images/2.png]]
 
 • The first byte defines which unit the value is in
 
@@ -34,7 +35,7 @@ The Kamstrup specifies a variable length register format. This format includes t
 
 Kamstrup implements floating numbers by the use of the following equation:
 
-![](https://imgur.com/jvlNriV)
+[[images/1.png]]
 
 SI tells if the value is negative, if SI is 1 then the value is negative. The SE tells if the value is a decimal fraction, if SE is 1 then the value is less than zero. The integer represents the value before translated into the floating point value.
 Because the Kamstrup protocol only uses base 10 floating points, later computations are easily done by modifying the point index by dividing with 10.
