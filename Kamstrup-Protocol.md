@@ -8,7 +8,9 @@ here is some excerpts:
 The Kamstrup Multical 601 protocol is a serial protocol with 1200 bits per second. The protocol is a request-response protocol where the data is encoded in many frames where each is 8 bits.
 The data frame is based on the OSI model. In this protocol, only three layers of the OSI model are used. These are the physical layer, data link and the application layer. The figure below show how each of the layers (shown as shaded) is related to the data frame.
 
-![](https://imgur.com/4sUYylQ)
+[[images/3.png]]
+
+
 
 ### Physical layer
 Data is transmitted byte wise in a binary data format. 8 data bit represent one byte of data. The physical layer uses ’Byte stuffing’ to compensate for byte values reserved as start, stop and acknowledge. The method is to substitute the reserved bytes values with a pair of byte values.
