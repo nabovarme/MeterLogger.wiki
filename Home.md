@@ -36,7 +36,7 @@ Put jumper on pins marked 'PRG' and connect the serial programmer to the MeterLo
 
 Run the following to clean, build and flash:
 ```  
-KEY=<key> AP=1 make clean all flashall
+AP=1 NO_CRON=1 SERIAL=SERIAL=9999999 KEY=ef500c9268cf749016d26d6cbfaaf7bf make clean all flashall
 ```  
 
 where &lt;key&gt; is the key copied in previous step.
