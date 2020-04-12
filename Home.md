@@ -14,7 +14,6 @@ Given the serial programmer is connected to /dev/ttyUSB0, run:
 git clone https://github.com/nabovarme/MeterLogger.git
 cd MeterLogger
 sudo docker build -t meterlogger:latest .
-docker run -t -i -v `pwd`:/meterlogger/MeterLogger -e BUILD_ENV="AP=1 NO_CRON=1 DEBUG_STACK_TRACE=1 EN61107=1 SERIAL=9999999 KEY=ef500c9268cf749016d26d6cbfaaf7bf" meterlogger:latest
 docker run -t -i --device=/dev/ttyUSB0 -v `pwd`:/meterlogger/MeterLogger meterlogger:latest /bin/bash
 ```  
 
