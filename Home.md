@@ -39,8 +39,6 @@ Run the following to clean, build and flash:
 AP=1 NO_CRON=1 SERIAL=SERIAL=9999999 KEY=ef500c9268cf749016d26d6cbfaaf7bf make clean all flashall
 ```  
 
-where &lt;key&gt; is the key copied in previous step.
-
 ### Configure MeterLogger
 Power on the meter with the MeterLogger installed and wait for the wireless network named KAM_&lt;serial&gt; to appear. Connect to the network with the 16 first characters from the key as password.
 
